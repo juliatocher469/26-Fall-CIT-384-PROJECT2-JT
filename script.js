@@ -2,6 +2,9 @@ $(function() { // Makes sure that your function is called once all the DOM eleme
     
     // Called function to update the name, happiness, and weight of our pet in our HTML
     checkAndUpdatePetInfoInHtml();
+
+    // Console demo: console.info() runs once when the page loads
+    logPageLoaded();
   
     // When each button is clicked, it will "call" function for that button (functions are below)
     $('.treat-button').click(clickedTreatButton);
@@ -21,6 +24,7 @@ $(function() { // Makes sure that your function is called once all the DOM eleme
       // Visual notification from the pet
       $('.pet-comment').text("Thank you! Yum!");
       checkAndUpdatePetInfoInHtml();
+      logPetStatus("Treat");
     }
     
     function clickedPlayButton() {
@@ -29,6 +33,7 @@ $(function() { // Makes sure that your function is called once all the DOM eleme
       // Visual notification from the pet
       $('.pet-comment').text("Yay! This is fun!");
       checkAndUpdatePetInfoInHtml();
+      logPetStatus("Play");
     }
     
     function clickedExerciseButton() {
@@ -39,6 +44,7 @@ $(function() { // Makes sure that your function is called once all the DOM eleme
       // Visual notification from the pet
       $('.pet-comment').text("Phew! I'm tired!");
       checkAndUpdatePetInfoInHtml();
+      logPetStatus(Exercise);
     }
     // New action button
     function clickedGroomButton() {
@@ -47,6 +53,7 @@ $(function() { // Makes sure that your function is called once all the DOM eleme
       pet_info.happiness += 5;
       $('.pet-comment').text("Squeaky Clean!");
       checkAndUpdatePetInfoInHtml();
+      logPetStatus(Groom);
     }
     // End of buttons
   
